@@ -1,0 +1,9 @@
+streamlit>=1.32.0
+beautifulsoup4>=4.12.3
+requests>=2.31.0
+pandas>=2.2.0
+plotly>=5.19.0
+lxml>=5.1.0
+reportlab>=4.1.0
+openpyxl>=3.1.2
+google-genai>=1.0.0
